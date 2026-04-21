@@ -1,9 +1,5 @@
 # CLAUDE.md - ClawFu (ex-MKTG Skills)
 
-> **CRITICAL WORKSPACE RULE**: `MTUERX-TMS` is a **read-only** active production project. Never write, edit, commit, or push to `/home/user/MTUERX-TMS/` or the `mtuerx/mtuerx-tms` repo. Clone + rename if you need a working copy. See `/home/user/CLAUDE.md` for full rules.
-
----
-
 ## Project Overview
 
 **ClawFu** 🦞🥋 - "I know ClawFu" - Download marketing skills directly into Claude.
